@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ashique &amp; Marjana — 17 January 2027</title>
+
+  <!-- WhatsApp & Social Preview Meta Tags -->
+  <meta name="description" content="Mr. Aboobacker & Mrs. Hafsath (Cherada Family) invite you to the wedding of Mohammad Ashique & Marjana Parveen on Sunday, 17 January 2027 at Mythri Bhavan, Kadampuzha." />
+  <meta property="og:title" content="Ashique & Marjana — 17 January 2027" />
+  <meta property="og:description" content="Sunday, 17 January 2027 • 11:30 AM onwards at Mythri Bhavan Auditorium, Kadampuzha." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1621801306185-8c0ccf9c8eb8?auto=format&fit=crop&w=1200&q=80" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cinzel:wght@400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      --black: #0d0d0d;
+      --charcoal: #1c1b1a;
+      --stone-ash: #dcd8d2;
+      --stone-ink: #46433f;
+      --white: #ffffff;
+      --off-white: #f4f2ef;
+      --ash-muted: #8a8680;
+      --silk-overlay: rgba(58, 54, 49, 0.72);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--black);
+      color: var(--white);
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-weight: 400;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    body.locked {
+      overflow: hidden;
+    }
+
+    /* =========================================
+       LUXURY "TAP TO OPEN" COVER SCREEN
+    ========================================= */
+    .cover-curtain {
+      position: fixed;
+      inset: 0;
+      z-index: 999;
+      background-color: var(--black);
+      color: var(--white);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 2rem;
+      transition: transform 0.9s cubic-bezier(0.77, 0, 0.175, 1), opacity 0.8s ease;
+    }
+
+    .cover-curtain.opened {
+      transform: translateY(-100%);
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .cover-frame {
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      padding: 3.75rem 2.75rem;
+      max-width: 480px;
+      width: 100%;
+    }
+
+    .cover-monogram {
+      font-family: 'Cinzel', serif;
+      font-size: 0.75rem;
+      letter-spacing: 0.35em;
+      text-transform: uppercase;
+      color: var(--ash-muted);
+      margin-bottom: 1.75rem;
+    }
+
+    .cover-names {
+      font-family: 'Cinzel', serif;
+      font-weight: 400;
+      font-size: clamp(1.75rem, 5vw, 2.5rem);
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      line-height: 1.25;
+      color: var(--white);
+    }
+
+    .cover-script {
+      font-family: 'Alex Brush', cursive;
+      font-size: 2rem;
+      color: rgba(255, 255, 255, 0.8);
+      margin-top: -0.15rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .cover-meta {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.62rem;
+      letter-spacing: 0.26em;
+      text-transform: uppercase;
+      color: var(--ash-muted);
+      margin-bottom: 2.5rem;
+    }
+
+    .cover-open-btn {
+      background: var(--white);
+      color: var(--black);
+      border: 1px solid var(--white);
+      padding: 0.9rem 2.25rem;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.65rem;
+      letter-spacing: 0.26em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: background 0.25s ease, color 0.25s ease;
+    }
+
+    .cover-open-btn:hover {
+      background: transparent;
+      color: var(--white);
+    }
+
+    /* =========================================
+       BAND 1: DARK DRAMATIC HERO (HENNA HANDS)
+    ========================================= */
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: center;
+      padding: 2.25rem 3rem 2.75rem;
+      background-color: var(--black);
+      overflow: hidden;
+      text-align: center;
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background-image: url("https://images.unsplash.com/photo-1621801306185-8c0ccf9c8eb8?auto=format&fit=crop&w=1800&q=80");
+      background-size: cover;
+      background-position: center;
+      filter: grayscale(100%) contrast(1.15) brightness(0.62);
+      z-index: 0;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        to bottom,
+        rgba(13, 13, 13, 0.72) 0%,
+        rgba(13, 13, 13, 0.28) 48%,
+        rgba(13, 13, 13, 0.88) 100%
+      );
+      z-index: 1;
+    }
+
+    .hero-nav {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 2.75rem;
+      flex-wrap: wrap;
+    }
+
+    .hero-nav a {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.62rem;
+      letter-spacing: 0.26em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.82);
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    .hero-nav a:hover {
+      color: var(--white);
+    }
+
+    .hero-center {
+      position: relative;
+      z-index: 2;
+      margin: auto 0;
+      padding: 4rem 0;
+    }
+
+    .hero-title {
+      font-family: 'Cinzel', 'Cormorant Garamond', serif;
+      font-weight: 400;
+      font-size: clamp(2.1rem, 6vw, 4.4rem);
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.96);
+      line-height: 1.15;
+    }
+
+    .hero-subtitle {
+      font-family: 'Alex Brush', cursive;
+      font-size: clamp(2.1rem, 4.5vw, 3.2rem);
+      color: rgba(255, 255, 255, 0.9);
+      margin-top: -0.35rem;
+    }
+
+    .hero-bottom {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      max-width: 1180px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 1rem;
+      font-style: italic;
+      font-size: 0.95rem;
+      letter-spacing: 0.08em;
+      color: rgba(255, 255, 255, 0.86);
+    }
+
+    /* =========================================
+       BAND 2: WARM STONE-ASH EDITORIAL SPLIT
+    ========================================= */
+    .story-band {
+      background-color: var(--stone-ash);
+      color: var(--stone-ink);
+      padding: 6.5rem 2rem;
+    }
+
+    .story-grid {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 330px 1fr;
+      gap: 4.5rem;
+      align-items: center;
+    }
+
+    .story-photo {
+      width: 100%;
+      height: 430px;
+      overflow: hidden;
+      background: #eceae6;
+    }
+
+    .story-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      filter: grayscale(100%) contrast(1.04);
+    }
+
+    .story-copy p {
+      font-size: 1.1rem;
+      line-height: 1.75;
+      color: var(--stone-ink);
+      margin-bottom: 1.45rem;
+    }
+
+    .story-copy p:last-child {
+      margin-bottom: 0;
+    }
+
+    .story-copy strong {
+      font-weight: 600;
+      color: #24221f;
+    }
+
+    /* =========================================
+       BAND 3: SHEER SILK PROGRAM & DETAILS SPLIT
+    ========================================= */
+    .details-band {
+      position: relative;
+      padding: 6.5rem 2rem;
+      color: var(--white);
+      overflow: hidden;
+      background-color: #3a3631;
+    }
+
+    .details-band::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: url("https://images.unsplash.com/photo-1582592641306-277abdcdbb7a?auto=format&fit=crop&w=1800&q=80");
+      background-size: cover;
+      background-position: center;
+      filter: grayscale(100%) contrast(1.05);
+      opacity: 0.38;
+      z-index: 0;
+    }
+
+    .details-band::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: var(--silk-overlay);
+      z-index: 1;
+    }
+
+    .details-grid {
+      position: relative;
+      z-index: 2;
+      max-width: 1060px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5.5rem;
+    }
+
+    .col-heading {
+      font-family: 'Cinzel', 'Cormorant Garamond', serif;
+      font-weight: 400;
+      font-size: clamp(1.5rem, 2.6vw, 2rem);
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--white);
+      margin-bottom: 2.75rem;
+    }
+
+    .program-list {
+      list-style: none;
+    }
+
+    .program-item {
+      display: grid;
+      grid-template-columns: 120px 1fr;
+      gap: 1.25rem;
+      align-items: baseline;
+      padding: 1.35rem 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.32);
+    }
+
+    .program-item:first-child {
+      padding-top: 0.5rem;
+    }
+
+    .prog-time {
+      font-size: 1rem;
+      letter-spacing: 0.04em;
+      color: rgba(255, 255, 255, 0.88);
+    }
+
+    .prog-name {
+      font-size: 1.15rem;
+      color: var(--white);
+    }
+
+    .prog-sub {
+      display: block;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 300;
+      color: rgba(255, 255, 255, 0.7);
+      margin-top: 0.25rem;
+      line-height: 1.5;
+    }
+
+    .detail-block {
+      margin-bottom: 2.35rem;
+    }
+
+    .detail-block:last-child {
+      margin-bottom: 0;
+    }
+
+    .detail-script {
+      font-family: 'Alex Brush', cursive;
+      font-size: clamp(2rem, 3.6vw, 2.65rem);
+      color: var(--white);
+      line-height: 1.05;
+      margin-bottom: 0.45rem;
+    }
+
+    .detail-block p {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.82rem;
+      font-weight: 300;
+      line-height: 1.75;
+      color: rgba(255, 255, 255, 0.86);
+    }
+
+    /* =========================================
+       BAND 4: MATTE BLACK COUNTDOWN, MAP & TRAVEL
+    ========================================= */
+    .venue-dark-band {
+      background-color: var(--black);
+      color: var(--white);
+      padding: 6.5rem 2rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .venue-wrap {
+      max-width: 1060px;
+      margin: 0 auto;
+    }
+
+    .countdown-block {
+      text-align: center;
+      padding-bottom: 5rem;
+      margin-bottom: 5rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .mini-kicker {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.62rem;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: var(--ash-muted);
+      display: block;
+      margin-bottom: 1.75rem;
+    }
+
+    .countdown-row {
+      display: flex;
+      justify-content: center;
+      gap: clamp(1.75rem, 5vw, 4.5rem);
+    }
+
+    .cd-val {
+      display: block;
+      font-size: clamp(2.5rem, 6vw, 4.2rem);
+      font-weight: 300;
+      line-height: 1;
+      color: var(--white);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .cd-lbl {
+      display: block;
+      margin-top: 0.6rem;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.6rem;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: var(--ash-muted);
+    }
+
+    .map-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 3.5rem;
+      align-items: center;
+    }
+
+    .map-info h2 {
+      font-family: 'Cinzel', serif;
+      font-weight: 400;
+      font-size: 2rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-bottom: 1.25rem;
+    }
+
+    .map-info p {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.86rem;
+      font-weight: 300;
+      color: rgba(255, 255, 255, 0.78);
+      line-height: 1.8;
+      margin-bottom: 1.25rem;
+    }
+
+    .map-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    .btn-white {
+      display: inline-block;
+      background: var(--white);
+      color: var(--black);
+      border: 1px solid var(--white);
+      padding: 0.85rem 1.85rem;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.65rem;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background 0.25s ease, color 0.25s ease;
+    }
+
+    .btn-white:hover {
+      background: transparent;
+      color: var(--white);
+    }
+
+    .btn-ghost {
+      background: none;
+      border: none;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+      padding: 0.35rem 0;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.65rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.82);
+      cursor: pointer;
+    }
+
+    .btn-ghost:hover {
+      color: var(--white);
+      border-color: var(--white);
+    }
+
+    .map-frame {
+      height: 390px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      overflow: hidden;
+      background: #1a1a1a;
+    }
+
+    .map-frame iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+      filter: grayscale(100%) invert(92%) contrast(1.06);
+    }
+
+    /* Dedicated Travel Notes from Nadapuram */
+    .travel-box {
+      margin-top: 4rem;
+      padding: 2.5rem 2.75rem;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      background: rgba(255, 255, 255, 0.03);
+      display: grid;
+      grid-template-columns: 260px 1fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    .travel-kicker {
+      display: block;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.62rem;
+      letter-spacing: 0.26em;
+      text-transform: uppercase;
+      color: var(--ash-muted);
+      margin-bottom: 0.4rem;
+    }
+
+    .travel-title {
+      font-family: 'Cinzel', serif;
+      font-weight: 400;
+      font-size: 1.45rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--white);
+    }
+
+    .travel-desc {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.86rem;
+      font-weight: 300;
+      line-height: 1.8;
+      color: rgba(255, 255, 255, 0.82);
+    }
+
+    /* =========================================
+       BAND 5: RSVP ON WARM OFF-WHITE (WHATSAPP)
+    ========================================= */
+    .rsvp-band {
+      background-color: var(--off-white);
+      color: var(--black);
+      padding: 6.5rem 2rem;
+    }
+
+    .rsvp-box {
+      max-width: 560px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .rsvp-box h2 {
+      font-family: 'Cinzel', serif;
+      font-weight: 400;
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin-bottom: 0.4rem;
+    }
+
+    .rsvp-script {
+      font-family: 'Alex Brush', cursive;
+      font-size: 2.35rem;
+      color: var(--stone-ink);
+      margin-bottom: 2.5rem;
+      display: block;
+    }
+
+    .rsvp-form {
+      display: flex;
+      flex-direction: column;
+      gap: 1.75rem;
+      text-align: left;
+    }
+
+    .rsvp-row {
+      display: grid;
+      grid-template-columns: 1fr 130px;
+      gap: 1.5rem;
+    }
+
+    .rsvp-form input,
+    .rsvp-form select,
+    .rsvp-form textarea {
+      width: 100%;
+      background: transparent;
+      border: none;
+      border-bottom: 1px solid #c9c4bc;
+      padding: 0.85rem 0;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.88rem;
+      font-weight: 300;
+      color: var(--black);
+      outline: none;
+      border-radius: 0;
+    }
+
+    .rsvp-form input:focus,
+    .rsvp-form select:focus,
+    .rsvp-form textarea:focus {
+      border-bottom-color: var(--black);
+    }
+
+    .rsvp-actions {
+      text-align: center;
+      margin-top: 1rem;
+    }
+
+    .btn-black {
+      display: inline-block;
+      background: var(--black);
+      color: var(--white);
+      border: 1px solid var(--black);
+      padding: 0.9rem 2.15rem;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.65rem;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background 0.25s ease, color 0.25s ease;
+    }
+
+    .btn-black:hover {
+      background: transparent;
+      color: var(--black);
+    }
+
+    .direct-call {
+      margin-top: 1.25rem;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.78rem;
+      color: var(--stone-ink);
+    }
+
+    .direct-call a {
+      color: var(--black);
+      text-decoration: none;
+      border-bottom: 1px solid #b5b0a8;
+    }
+
+    /* Footer + Subtle QR Trigger */
+    footer {
+      background-color: var(--black);
+      color: rgba(255, 255, 255, 0.78);
+      text-align: center;
+      padding: 3.75rem 1.5rem;
+    }
+
+    .footer-title {
+      font-family: 'Cinzel', serif;
+      font-size: 1.2rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--white);
+      margin-bottom: 0.45rem;
+    }
+
+    .footer-meta {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.62rem;
+      letter-spacing: 0.26em;
+      text-transform: uppercase;
+      color: var(--ash-muted);
+      margin-bottom: 1.25rem;
+    }
+
+    .qr-trigger {
+      background: none;
+      border: none;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+      padding-bottom: 0.2rem;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.6rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--ash-muted);
+      cursor: pointer;
+    }
+
+    .qr-trigger:hover {
+      color: var(--white);
+      border-color: var(--white);
+    }
+
+    /* QR Code Modal */
+    .qr-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 900;
+      background: rgba(13, 13, 13, 0.85);
+      display: none;
+      justify-content: center;
+      align-items: center;
+      padding: 1.5rem;
+    }
+
+    .qr-modal.active {
+      display: flex;
+    }
+
+    .qr-card {
+      background: var(--white);
+      color: var(--black);
+      padding: 2.5rem 2rem;
+      max-width: 360px;
+      width: 100%;
+      text-align: center;
+    }
+
+    .qr-card h3 {
+      font-family: 'Cinzel', serif;
+      font-size: 1.25rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin-bottom: 0.5rem;
+    }
+
+    .qr-card p {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.78rem;
+      color: var(--stone-ink);
+      margin-bottom: 1.5rem;
+    }
+
+    .qr-img-box {
+      width: 200px;
+      height: 200px;
+      margin: 0 auto 1.5rem;
+      border: 1px solid #e0ddd7;
+      padding: 0.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .qr-img-box img {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    /* Scroll Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.75s ease, transform 0.75s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .story-grid,
+      .details-grid,
+      .map-grid,
+      .travel-box {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+      }
+      .story-photo {
+        max-width: 340px;
+        margin: 0 auto;
+        height: 410px;
+      }
+      .travel-box {
+        padding: 2rem 1.75rem;
+        gap: 1rem;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .cover-frame {
+        padding: 2.75rem 1.5rem;
+      }
+      .hero {
+        padding: 1.75rem 1.25rem 2.25rem;
+      }
+      .hero-nav {
+        gap: 1.2rem;
+      }
+      .hero-bottom {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 0.4rem;
+      }
+      .program-item {
+        grid-template-columns: 95px 1fr;
+      }
+      .rsvp-row {
+      
